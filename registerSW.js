@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/FRG-Kids-PWA-Preview/sw.js', { scope: '/FRG-Kids-PWA-Preview/' })})}

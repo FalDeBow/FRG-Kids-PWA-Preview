@@ -1,0 +1,101 @@
+{
+  "pack": "FRG-Kids AAC Tactile Sound & 3D Press Pack",
+  "version": "1.0.0",
+  "license": "Proprietary / FR-GLASS.DEV (Synthesized Original Offline Assets)",
+  "sampleRate": 22050,
+  "channels": 1,
+  "maxDurationSeconds": 0.65,
+  "sensorySafe": true,
+  "cues": {
+    "request": {
+      "file": "./audio/cues/request.wav",
+      "durationSec": 0.16,
+      "bytes": 7100,
+      "description": "Ketukan marimba hangat + pop lembut untuk permintaan (request)"
+    },
+    "reject": {
+      "file": "./audio/cues/reject.wav",
+      "durationSec": 0.2,
+      "bytes": 8864,
+      "description": "Nada turun lembut yang menenangkan (bukan bunyi salah) untuk menolak (reject)"
+    },
+    "express": {
+      "file": "./audio/cues/express.wav",
+      "durationSec": 0.18,
+      "bytes": 7982,
+      "description": "Akord kalimba hangat untuk mengekspresikan perasaan (express)"
+    },
+    "comment": {
+      "file": "./audio/cues/comment.wav",
+      "durationSec": 0.14,
+      "bytes": 6218,
+      "description": "Ketukan kayu ceria singkat untuk komentar/observasi (comment)"
+    },
+    "ask": {
+      "file": "./audio/cues/ask.wav",
+      "durationSec": 0.22,
+      "bytes": 9746,
+      "description": "Interval naik penuh rasa ingin tahu untuk bertanya (ask)"
+    },
+    "social": {
+      "file": "./audio/cues/social.wav",
+      "durationSec": 0.24,
+      "bytes": 10628,
+      "description": "Dua ketukan ceria ramah untuk sapaan sosial (social)"
+    },
+    "help": {
+      "file": "./audio/cues/help.wav",
+      "durationSec": 0.28,
+      "bytes": 12392,
+      "description": "Lonceng kayu dua nada yang tenang dan jelas untuk minta bantuan (help)"
+    },
+    "break": {
+      "file": "./audio/cues/break.wav",
+      "durationSec": 0.38,
+      "bytes": 16802,
+      "description": "Helaan nada menurun yang sangat lembut untuk istirahat (break)"
+    },
+    "success": {
+      "file": "./audio/cues/success.wav",
+      "durationSec": 0.48,
+      "bytes": 21212,
+      "description": "Arpeggio marimba-celesta ceria dan hangat saat berhasil (success)"
+    },
+    "toot": {
+      "file": "./audio/cues/toot.wav",
+      "durationSec": 0.58,
+      "bytes": 25622,
+      "description": "Peluit kereta kayu lembut dua ketukan untuk TrainRide (toot)"
+    },
+    "move": {
+      "file": "./audio/cues/move.wav",
+      "durationSec": 0.3,
+      "bytes": 13274,
+      "description": "Gerakan naik lembut saat kereta mulai berjalan (move)"
+    },
+    "arrive": {
+      "file": "./audio/cues/arrive.wav",
+      "durationSec": 0.48,
+      "bytes": 21212,
+      "description": "Lonceng stasiun lembut saat tiba di tujuan (arrive)"
+    },
+    "drop": {
+      "file": "./audio/cues/drop.wav",
+      "durationSec": 0.16,
+      "bytes": 7100,
+      "description": "Pop empuk saat meletakkan/memberi objek (drop)"
+    },
+    "tap_soft": {
+      "file": "./audio/cues/tap_soft.wav",
+      "durationSec": 0.09,
+      "bytes": 4012,
+      "description": "Ketukan tombol lembut untuk navigasi umum/tab kategori"
+    },
+    "category_switch": {
+      "file": "./audio/cues/category_switch.wav",
+      "durationSec": 0.13,
+      "bytes": 5776,
+      "description": "Ketukan woodblock ringan saat berpindah kategori papan AAC"
+    }
+  }
+}
